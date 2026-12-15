@@ -1,5 +1,69 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Concept Variable was fronted by Montreal writer Sylvain Houde, now a freelance journalist, literary columnist, and researcher for various media outlets (Radio-Canada, Télé-Québec, Voir)."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "ef1576ff-40f7-4bc6-83e3-3ec9336c90a0"
+    },
+    {
+      "start_time": 177,
+      "end_time": 177,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "His sister Célina de Romantica also sang, and the musicians are : Billy Molécule (François Alfred Mignault) : Bass , Richard Garneau : Guitar & sax , Serge P. Brunelle: Beat box, electronics"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "d10fdcd6-bb26-401a-8fb6-db123852795b"
+    },
+    {
+      "start_time": 334,
+      "end_time": 334,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The song “The Story Of Billy Manicoti” is on the Ultimatum documentary vinyl LP."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "External Resource"
+        }
+      ],
+      "uuid": "b006517f-4f51-4389-b4fa-c4b5f8a030dc"
+    }
+  ],
   "event_id": "bd7d6e44-818c-42eb-9363-4abaa36ece0a",
   "set": "Alan Lord Commentary",
   "source_id": "00bf0e92-4e2b-4bd2-add4-f50c10638653"
