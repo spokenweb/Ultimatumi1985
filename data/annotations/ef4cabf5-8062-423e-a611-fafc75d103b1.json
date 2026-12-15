@@ -1,5 +1,3138 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Test. Is this mic on? Yeah, great."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "93eac677-b8ae-4a16-abc6-66a465d09676"
+    },
+    {
+      "start_time": 3,
+      "end_time": 8,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Microphone sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "88ba7b6e-0095-4dad-9fb4-8e6510ddaf9a"
+    },
+    {
+      "start_time": 8,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ugh. This looks like the English ugh, evening. Sounds like it to me from the lineup."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "532fca6c-9c78-4717-98a1-6c3abfe2a93e"
+    },
+    {
+      "start_time": 12,
+      "end_time": 14,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "8136d8fb-f025-4eaf-8cdb-7a068fa578f9"
+    },
+    {
+      "start_time": 14,
+      "end_time": 17,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um. So I’m gonna read in English."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "fb3459b2-5ddf-45e6-9124-1cc3da0b60e8"
+    },
+    {
+      "start_time": 17,
+      "end_time": 23,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Microphone sounds. Chatter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        },
+        {
+          "tag": "Audience",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "cd3f169b-0dcd-4792-ae6b-d21777ebff3f"
+    },
+    {
+      "start_time": 23,
+      "end_time": 24,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This microphone’s a bit imposing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "0cc75697-b369-4680-a885-7d864fb4baaf"
+    },
+    {
+      "start_time": 24,
+      "end_time": 26,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "05851e43-cf65-4a80-b5f5-e06869a0c11a"
+    },
+    {
+      "start_time": 26,
+      "end_time": 35,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, this is really actually very good, I think it’s been going well, uh. Everyone should give Alan Lord a, um hand. I don’t know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "46e70360-9d95-4330-a389-5be15e83ee9d"
+    },
+    {
+      "start_time": 35,
+      "end_time": 36,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Scattered applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "84d52195-b17c-43ac-afd8-2781306771d7"
+    },
+    {
+      "start_time": 36,
+      "end_time": 36,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Aye, aye, aye, aye."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Performers and Speakers"
+        }
+      ],
+      "uuid": "3e0f72bf-05c9-40c9-8de6-c5a8983bdfe4"
+    },
+    {
+      "start_time": 36,
+      "end_time": 37,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "5aae252d-9787-494f-8f39-fcc95e3d35eb"
+    },
+    {
+      "start_time": 37,
+      "end_time": 38,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Okay. That’s wonderful."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Performers and Speakers"
+        }
+      ],
+      "uuid": "c3f7f975-c228-42ef-b403-9953df69b0e0"
+    },
+    {
+      "start_time": 38,
+      "end_time": 40,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "3ec0ae41-ebe9-4326-bc7d-91968130c8c8"
+    },
+    {
+      "start_time": 40,
+      "end_time": 43,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Actually, I’m the MC for the rest of the evening–no, I’m just kidding."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "d17970bf-ee27-4911-a1a5-346eada478da"
+    },
+    {
+      "start_time": 43,
+      "end_time": 44,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Soft laughter. Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "ff26637b-c2c7-481a-9e7c-b2cd19fe7a0f"
+    },
+    {
+      "start_time": 44,
+      "end_time": 45,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "8f425286-f796-49b1-95a4-faa4093e7819"
+    },
+    {
+      "start_time": 45,
+      "end_time": 45,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "823a6f89-9ed5-4b7f-aba0-df7ba8882b39"
+    },
+    {
+      "start_time": 45,
+      "end_time": 95,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That last piece was rather good. I sort like that Misker, Mr. Bill, Kafka-esque, uh, take on things. It was quite good. The split screen stuff was quite–was quite interesting. He was talking about fish being fried, I kind of thought that was a nice take. It reminded me of that–an accident I heard of in England one time. Um, a woman had been trapped in a, uh, small MG. Under the body, uh, of her lover, in Lover’s Lane I guess. He was two-hundred and fifty pounds, she was ninety six pounds. And they had been manipulating themselves so she was trapped–they got, somehow, jammed underneath the steering column and the seat. And uh, they couldn’t get extricated after they’d uh, uh, finished what they were doing. Uh, had to scream for help and eventually a car crew had to come along, one of those car crews, the big snips, and they had to cut the car open with those tin snips. Um…And then cars, you know, she was very distraught and uh, uh, she, they, she said to the policeman, um, how am I gonna explain this to my husband?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "1517a7d8-99b9-4480-a540-ae60fd79bfed"
+    },
+    {
+      "start_time": 105,
+      "end_time": 106,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Scattered laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "8c700d62-9999-41ce-9d78-f66a8a5c513e"
+    },
+    {
+      "start_time": 106,
+      "end_time": 112,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Apparently he wasn’t even her husband, that was, the two-hundred and fifty pound fellow. Interesting stuff."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "4c5015be-59e4-4551-8fb0-5175d7534377"
+    },
+    {
+      "start_time": 112,
+      "end_time": 114,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "d6b5aca4-a18c-4dd6-8f41-53afdb6dec0a"
+    },
+    {
+      "start_time": 114,
+      "end_time": 116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh here we go. Um…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "4c9e8757-1595-4b42-bb3e-1491da41d4c3"
+    },
+    {
+      "start_time": 116,
+      "end_time": 117,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "01a58610-6d94-415b-b349-a873c37f9627"
+    },
+    {
+      "start_time": 117,
+      "end_time": 118,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "54f65b4c-a11b-4def-b022-702e15301ade"
+    },
+    {
+      "start_time": 118,
+      "end_time": 121,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "fb0d4a10-3988-4c15-ba7f-2f99b1123dae"
+    },
+    {
+      "start_time": 121,
+      "end_time": 136,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So this is gonna be just a straight reading. I’m just doing straight readings now. [Laughs]. Strange, I don’t know why they invited me here. Alright. Um, well one more thing, just before we get into it. You know, there was a sighting of a uh, Tasmanian wolf. [Microphone feedback]. Apparently last year. That’s a marsupial wolf. You know, about the marsupial wolves, the borhyaenids and all that. I was just telling some friends of mine, the TRG Research Group, who are going to be playing later tonight, about this story. The marsupials took over South America, um, and then when the land bridge was formed in Panama, the placental mammals, which is us, then took over from them. A great… Battle. Here we go: “Control Data.” This is my favourite factory outside of Toronto. Well, it’s not a factory, it’s a head office. You know Control Data, their [unintelligible] and stuff like that. Bad people. Um. But I like the factory. I’d like to work there, if I could. But they never–they always turn down my CVs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "b543827a-f2ba-4a41-a6bf-74ee9ded6b36"
+    },
+    {
+      "start_time": 179,
+      "end_time": 180,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligible]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "80cb6a73-70e1-4324-aa19-42341fc195d7"
+    },
+    {
+      "start_time": 180,
+      "end_time": 183,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is “Control Data.” Um…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "afac49c3-aaa0-4cfe-9681-21c20166d774"
+    },
+    {
+      "start_time": 183,
+      "end_time": 187,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Reads “Control Data” [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "51fddcf1-7107-4407-a4a8-1e8eb0dcada6"
+    },
+    {
+      "start_time": 187,
+      "end_time": 217,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That’s incidentally–the writer’s in the crowd, if you, well, if you tried explaining, you know, who you are: I’m a writer, you know, poet, um… Instead of saying that, you say you’re a continuity consultant. Those are the people that make sure that you’re still–you know movies, when somebody’s smoking a cigarette, it’s kind of half way through–then they make sure in the next frame, it’s still half way through, or they’re still wearing a red shirt. It’s kind of an interesting job if you think about it. [Breathes deeply]. Um…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "7861ea45-bbe3-4be1-b92c-7d965a2aaed9"
+    },
+    {
+      "start_time": 206,
+      "end_time": 206,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "537436c1-b68b-49d5-b2a1-87b4c43a2ea6"
+    },
+    {
+      "start_time": 206,
+      "end_time": 212,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know the guys that write into the National Enquirer and get the bloopers and everything like that, you know. Hey, your socks are… Don’t match."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "1a14d0ab-6909-437a-ac5d-80252df5389e"
+    },
+    {
+      "start_time": 212,
+      "end_time": 221,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes “Control Data.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "77b42d8f-762b-47c5-8098-6e796c616607"
+    },
+    {
+      "start_time": 221,
+      "end_time": 222,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "173ea1df-98a1-4e75-8f26-0937460c769d"
+    },
+    {
+      "start_time": 222,
+      "end_time": 223,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That’s a problem, eh?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "dd96cd34-11ad-441d-89b3-2b8513d6e923"
+    },
+    {
+      "start_time": 223,
+      "end_time": 233,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes “Control Data.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "40932e26-67ca-4d08-bcb7-06ca6464e229"
+    },
+    {
+      "start_time": 233,
+      "end_time": 245,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Montreal is getting very interesting now isn’t it? I think this is really… I mean, the last time I was here I remember seeing a lot of rats and stuff but… Like the last like ten years, this is incredible. I mean this space is really quite, this is amazing, what, last night was incredible."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "cef77272-856f-4a4d-9ba3-e95799270a5d"
+    },
+    {
+      "start_time": 245,
+      "end_time": 257,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes “Control Data.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "8ddbecf8-36f6-4c2e-a402-99362e218f89"
+    },
+    {
+      "start_time": 257,
+      "end_time": 259,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Okay."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "490454d0-fc5a-411f-b616-34a81de6a9e2"
+    },
+    {
+      "start_time": 259,
+      "end_time": 267,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes “Control Data.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "b0663659-c75d-44fe-9f68-34ea7766eae9"
+    },
+    {
+      "start_time": 267,
+      "end_time": 269,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That’s good, that’ll fuck up any paper."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "002f3dcc-b80f-42a7-912d-69869520dca1"
+    },
+    {
+      "start_time": 269,
+      "end_time": 272,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "0fadec2e-9f1a-4975-b1a2-8063a667990c"
+    },
+    {
+      "start_time": 272,
+      "end_time": 273,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Exploding Hearts."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "66370753-445c-4926-8647-fdbb61c7c926"
+    },
+    {
+      "start_time": 273,
+      "end_time": 275,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tapping sounds, room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "486de68c-fe73-4c67-8081-3d27388f6ef5"
+    },
+    {
+      "start_time": 275,
+      "end_time": 292,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Actually this is a, folk, this is a little folk tale. You know, you know the uh, uh, folk mythology, you know those stories, like the, the uh… The poodle and the microwave oven, uh, that explodes after the rain all this, you know, there’s been a book that’s come out on it, but there was a folk tale that came from Montreal, originated in the speed culture of the early seventies, late sixties…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "c5595ae0-9131-4786-bbae-20b506453204"
+    },
+    {
+      "start_time": 292,
+      "end_time": 293,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Soft laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "8d9b8013-141b-4edc-81af-6e078e4cc535"
+    },
+    {
+      "start_time": 293,
+      "end_time": 296,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um… And this was, the story–"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "66727621-e58f-4fad-9f62-30370b5072d3"
+    },
+    {
+      "start_time": 296,
+      "end_time": 296,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Setting and Tech"
+        }
+      ],
+      "uuid": "8cdedd80-24ea-49d2-9a0d-ebdd90796242"
+    },
+    {
+      "start_time": 296,
+      "end_time": 302,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Was that somebody had taken two… And it’s possible to take, run two grams of methamphetamine."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "5bb7369f-ada1-4d2d-88f6-83d3a080fd7c"
+    },
+    {
+      "start_time": 302,
+      "end_time": 302,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bang."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "9d1046eb-8105-4247-a861-b7c6bb160b78"
+    },
+    {
+      "start_time": 302,
+      "end_time": 321,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Umm… And was sitting there with their heart, their cardiovascular system at the outside limit of its performance, right, like the uh, performance envelope in the right stuff, if they uh, called it that. Um, so he was just sitting very still on the floor, crossed legged in a yoga position, just trying to keep from, heh, you know overamping, and then somebody comes in and slams the door."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "a91da723-6629-45e6-9517-b0f4faeadeec"
+    },
+    {
+      "start_time": 321,
+      "end_time": 322,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Setting and Tech"
+        }
+      ],
+      "uuid": "e4bbd499-3806-47f5-9177-5fa3c6154d8f"
+    },
+    {
+      "start_time": 322,
+      "end_time": 328,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And then apparently blood comes out of every orifice of his body, you know it was like–just sort of like a hamburger suddenly or something like that. But uh…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "905ee845-966e-4332-9e36-798af1a2cd16"
+    },
+    {
+      "start_time": 328,
+      "end_time": 331,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "f0732db6-c17f-48a5-8df3-c12e34d2735c"
+    },
+    {
+      "start_time": 331,
+      "end_time": 341,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This piece sort of came from that, uh, that image. Of course it’s just mythology. There’s actually only ever been one recorded case of a methedrine, uh, DOA I think."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "238e5bf8-140d-44ce-ae17-4fc9b7a960c0"
+    },
+    {
+      "start_time": 341,
+      "end_time": 346,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Reads “Exploding Hearts” [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "07604947-f579-4883-93c0-18202eda77ea"
+    },
+    {
+      "start_time": 346,
+      "end_time": 346,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "d4c8cc6a-d841-48af-b44c-bca0b31b4e36"
+    },
+    {
+      "start_time": 346,
+      "end_time": 366,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues “Exploding Hearts.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "1421417a-896b-45ae-a716-4c9bb494a0db"
+    },
+    {
+      "start_time": 366,
+      "end_time": 381,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know about horned toads if you’re–go out West, uh… It’s actually, it’s an Indigenous lizard to uh, Canada, it’s a little, it looks like a toad with a tail. But it’s actually a lizard and when they get excited or frightened they shoot blood out of their eyes. It would be great actually, you know, to be able to do that yourself as [unintelligible] techniques, you know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "eb9a6cf8-a027-40ff-b2dd-e3a59cae0b75"
+    },
+    {
+      "start_time": 381,
+      "end_time": 382,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "ce4dab64-b2e2-4e99-8f8e-776b73c871a8"
+    },
+    {
+      "start_time": 382,
+      "end_time": 384,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And when you’re frightened just [breathy sound], you know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "1f136b1d-8929-407a-9221-a47788983b09"
+    },
+    {
+      "start_time": 384,
+      "end_time": 385,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "691d8213-85c1-4ac0-9ffe-44eeb83e50f1"
+    },
+    {
+      "start_time": 385,
+      "end_time": 387,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And you know, people’s white shirts. It would look good, I…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "17c7a9eb-35bf-4ee0-99f7-26671d0087ed"
+    },
+    {
+      "start_time": 387,
+      "end_time": 391,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "09b0182d-5338-4728-a103-9a0a6c514c03"
+    },
+    {
+      "start_time": 391,
+      "end_time": 393,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mouth sounds. Sighs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "823cb805-8afe-448c-bddd-1d69282268c6"
+    },
+    {
+      "start_time": 393,
+      "end_time": 399,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "68d36e4e-1447-40ba-96cd-31e19d636b69"
+    },
+    {
+      "start_time": 399,
+      "end_time": 466,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes “Exploding Hearts.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "2c1893ae-f4d9-49c7-981f-e6d094ae994b"
+    },
+    {
+      "start_time": 466,
+      "end_time": 466,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "eb0acc62-35b4-4b00-b663-abaaf782748f"
+    },
+    {
+      "start_time": 466,
+      "end_time": 530,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues “Exploding Hearts.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "6b2fa318-93c6-4a7a-ab59-4da5e9a263db"
+    },
+    {
+      "start_time": 530,
+      "end_time": 531,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "7283bbd5-d488-4952-8936-f7f6033f3ffe"
+    },
+    {
+      "start_time": 531,
+      "end_time": 533,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "6b2d4c0e-ba0d-45b3-9c82-e9527a5bb86f"
+    },
+    {
+      "start_time": 533,
+      "end_time": 534,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Woo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "602a1812-085a-4434-b218-fab1ac280984"
+    },
+    {
+      "start_time": 534,
+      "end_time": 543,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes “Exploding Hearts.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "018efa5f-bd55-43a7-bba2-738d762d9ec7"
+    },
+    {
+      "start_time": 543,
+      "end_time": 589,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh yeah. Dr. Delgado, you know about Dr. Delgado? Uh Dr. Delgado was a Spanish neurologist who got, I think he worked with Wilder Penfield in Montreal for a while. You all know Wilder Penfield. Um. Very interesting guy. He was the one who did exposed brain operations and needles and uh, uh. Uh, stimulating certain parts of the exposed brain and then patients would uh, evoke memories of their childhood, they’d say: Gee, I’m at a concert, I’m playing, uh, Beethoven’s fifth, uh, you know, but they never did. No, actually they would and uh… Uh, or they, he would poke another ear and they’d have another evoked response, very interesting stuff. Actually, directly manipulating the brain. Penfield spent hours and hours manipulating the brains of, exposed brains. Very interesting guy. Would’ve been fun at cocktail parties."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "546efa1c-1038-4206-9756-ebe166b07aa3"
+    },
+    {
+      "start_time": 589,
+      "end_time": 590,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "6c9c2c21-0789-4919-9f9e-468e49f54f8a"
+    },
+    {
+      "start_time": 590,
+      "end_time": 610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do another brain today, uh. Yeah it was great, it was [unintelligible]. Uh, you probably have a very pink one, uh [laughs]. Uh, there’s a nice description of the brain, um, by W. Grey Walter. Uh. Strange name for a guy that’s into neurology. There’s a another guy called grey matter I think and there’s one, there’s, there’s a doctor brain who does research on brains."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "ed99311b-3cdb-45f3-b5a6-51b6bbc66ef8"
+    },
+    {
+      "start_time": 610,
+      "end_time": 610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "304a163f-2f3c-4105-acd5-262de88406ba"
+    },
+    {
+      "start_time": 610,
+      "end_time": 651,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It’s a very recursive World. Uhhh, but uh, Grey Walter’s quote is the, um, the brain is a universe, or the consciousness in man is a universe contained in a cup full of pinkish–gr-uh, a-a tepid cup full of pinkish grey, electric jelly. Very nice. Yeah. Well now, Dr. Delgado, get back to Dr. Delgado. Dr. Delgado was this guy from Spain who went to MIT. And he was the guy who was, put electrodes into bowls, or brains, and then could control the uh, huh [plosive], hey this is nice. Control the brain of of the bowl from up in the stands. There’s a great film of Dr. Delgado with a remote control unit. Uh, having his bowl charge one lone toreador. And nobody else in the stadium. Just him, and and making the bowl stop, and salivate, back up, and go forward, you know…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "1dd8f729-8dd4-43f3-8508-28c660fff126"
+    },
+    {
+      "start_time": 651,
+      "end_time": 653,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "b269b51d-40f6-482f-b558-d7f0c2b4da45"
+    },
+    {
+      "start_time": 653,
+      "end_time": 678,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Laughs]. Very crude actually. [Unintelligible] but he got very interesting after a while, he got very into these, what they call [possibly: Chimatrodes] which are osmotic syphons that go to specific brain sites linked up to a computer through radio control. Now, the possibilities are endless, it’s actually the direct linkage with the human mind and the computers. Uh, he left MIT under strange circumstances and is now in Spain again. But I think he went back to MIT just last year, somebody told me. Anway–"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "e2e9121e-a301-46c8-b8b5-95c2999aecbd"
+    },
+    {
+      "start_time": 678,
+      "end_time": 679,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "6d9c2d1c-6194-4ba0-b2f3-c0c51cbaed74"
+    },
+    {
+      "start_time": 679,
+      "end_time": 678,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That’s the background for the parenthesis in this piece. And remoras are my favourite parasites. Ummm. You know remoras, those fish that attach themselves to sharks with suckers. Imagine like having these fish that attach themselves to your neck and stuff and every time you eat they jump out and sort of, [laughs], get your food before you get a chance to eat it, you know–"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "39716955-1ae4-4bce-84ac-c889ab7170c3"
+    },
+    {
+      "start_time": 695,
+      "end_time": 696,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "8b9ffe83-922a-498d-93c3-2e4b44b56c4b"
+    },
+    {
+      "start_time": 696,
+      "end_time": 697,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know how sharks feel. Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "a263bc5b-8946-4327-af98-d174151a1090"
+    },
+    {
+      "start_time": 697,
+      "end_time": 698,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Whimper."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "276a66cf-b4d6-450f-83ae-50c51233f49c"
+    },
+    {
+      "start_time": 698,
+      "end_time": 702,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Okay, here we go. That’s, that’s the setup for one line. [Laughs]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "dac07bc9-7e3e-4164-885d-7ef1dea0d234"
+    },
+    {
+      "start_time": 702,
+      "end_time": 705,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "7c560887-17df-48d2-a6ef-770bfc8bb802"
+    },
+    {
+      "start_time": 705,
+      "end_time": 717,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes “Exploding Hearts.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "28c8f174-6bd5-441b-9f7b-8970f98e47f9"
+    },
+    {
+      "start_time": 717,
+      "end_time": 718,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "61c4ac5a-c375-426c-b8b0-6fda3784bf3c"
+    },
+    {
+      "start_time": 718,
+      "end_time": 722,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues “Exploding Hearts.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "d5259a89-f06d-4cbf-9760-f35fe92417c0"
+    },
+    {
+      "start_time": 722,
+      "end_time": 724,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter, clapping."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "7a61398b-5e0e-42a5-91d9-43e6ba90ef69"
+    },
+    {
+      "start_time": 724,
+      "end_time": 741,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hey. Okay. Poem–okay, just a minute. “Poem Using Lines Spoken by Suzanne.” Suzanne was somebody I knew who had a brain hemorrhage, and uh, a very strange experience, and as she came back, she spoke these words. And I put them together in a sequence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "418923d0-959b-42ca-a9c9-e07149d3980c"
+    },
+    {
+      "start_time": 741,
+      "end_time": 771,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Reads “Poem Using Lines Spoken by Suzanne” [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "dc1dc3b9-383b-4283-9a59-e0a768b366ad"
+    },
+    {
+      "start_time": 771,
+      "end_time": 776,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Papers ruffling, room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "e742ee41-4c70-45ad-a3a1-414fad141a7d"
+    },
+    {
+      "start_time": 776,
+      "end_time": 801,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh here’s a tornado story. Uh, I love tornados. Here’s an interesting illustration from this book. Um, this is a giant blastoid rising in a quarry of, of limestone in Southwestern Ontario and over the horizon are, uh, uh, [possibly: bivalves] attached to inverted tor-tornados. You can see them coming in over the horizon like [possibly: Zeppelin] almost. This is a very commonplace scene in Ontario. You should see Ontario these days, it’s really getting interesting."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "6ac032be-3b28-48bf-bf2c-3ef9962ea944"
+    },
+    {
+      "start_time": 801,
+      "end_time": 806,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "659de7ba-d774-449d-8972-26d59d0a48f3"
+    },
+    {
+      "start_time": 806,
+      "end_time": 806,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Clears throat."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "2a88d0de-97c2-4afa-ab40-2b6982f2ebdd"
+    },
+    {
+      "start_time": 806,
+      "end_time": 808,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Chatter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "37825396-c32f-49f5-b61c-6839057fca9c"
+    },
+    {
+      "start_time": 808,
+      "end_time": 811,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh yeah, just a minute. There’s an even better one."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "ded5f206-851c-42f2-8280-0b9ae7f14b4a"
+    },
+    {
+      "start_time": 811,
+      "end_time": 814,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Chatter continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "47e9b6ad-0652-451d-b623-f20f08d91dd8"
+    },
+    {
+      "start_time": 814,
+      "end_time": 823,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Okay this is, this is not um, this is Mr. Jackson in Kansas city May 20th, 1957. This is a–eyewitness account of a tornado."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "da6e4f08-8bb4-4312-bb22-0122ff598e95"
+    },
+    {
+      "start_time": 823,
+      "end_time": 836,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recites Mr Jackson’s eyewitness account [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "ceabb31b-52c4-4669-aed6-2b97784fadfa"
+    },
+    {
+      "start_time": 836,
+      "end_time": 837,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is heavy storm."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "bb6b3963-7c4a-4997-952d-69d3faa8c7b2"
+    },
+    {
+      "start_time": 837,
+      "end_time": 838,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes reciting Mr Jackson’s eyewitness account."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "f88e4d5e-6512-45c5-8544-6168b2aa7493"
+    },
+    {
+      "start_time": 838,
+      "end_time": 839,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs [plosive], breathes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "e4f264b9-0c17-48cb-ad05-4b8d43f6c1fc"
+    },
+    {
+      "start_time": 839,
+      "end_time": 868,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes reciting Mr Jackson’s eyewitness account."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "67830d57-12a3-42c5-bdf2-3c76570ef25a"
+    },
+    {
+      "start_time": 868,
+      "end_time": 871,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was holding onto a tree–trunk. [Laughs]. The tree was gone afterwards."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "7143cd22-6cf6-4d91-bc8e-7af055f20de2"
+    },
+    {
+      "start_time": 871,
+      "end_time": 878,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes reciting Mr Jackson’s eyewitness account."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "ec414efb-3660-4325-a449-5c36a2f0374d"
+    },
+    {
+      "start_time": 878,
+      "end_time": 879,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "0fab0ae4-73e8-4724-9a8b-462f6fb84779"
+    },
+    {
+      "start_time": 879,
+      "end_time": 880,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes reciting Mr Jackson’s eyewitness account."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "0b86be9e-daae-4b98-bc9e-3c16607c1e76"
+    },
+    {
+      "start_time": 880,
+      "end_time": 881,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "d4e9ac24-5d77-4ff3-8715-e67203178165"
+    },
+    {
+      "start_time": 880,
+      "end_time": 884,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Laughs]. These are wonderful observers. It’s great to have observers like this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "51d5db7d-ac61-472d-9c1a-82065b7a5869"
+    },
+    {
+      "start_time": 884,
+      "end_time": 885,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "9138c036-fd73-4800-9418-6e24359a5b9c"
+    },
+    {
+      "start_time": 885,
+      "end_time": 903,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There’s another kid, there’s a little… There’s a great film, is uh, a movie called catastrophe, if you ever get a chance to see it. It’s great. It’s all, film catastrophe, it’s like the galloping bridge with cars flying off it, you remember that? Did you ever see the pictures of the bridge galloping? Strange stuff. You know, I always thought of–bridges would gallop but I realized later it was wind that started that, you know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "81f10e73-2c0d-4613-af66-1f2adbde898d"
+    },
+    {
+      "start_time": 903,
+      "end_time": 904,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Wheeze. Soft laughter, chatter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "decadeda-4bd6-4d42-ad33-cbe8dedfe7b4"
+    },
+    {
+      "start_time": 904,
+      "end_time": 925,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Smacks lips]. But anyways catastrophe has a great, rock-steady shot. Shot by an eight-year old boy, with his home uh, video eight, uh, eight millimeter camera. From the living room window of a tornado destroying houses across the street in a suburban town in Texas. His pati–his parents were in, his patients [laughs], his, his parents were in the basement, apparently hiding, and he’d run up with the camera and did this incredible film job."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "c4b862bd-9d90-4ec7-9bd1-631d502cd718"
+    },
+    {
+      "start_time": 925,
+      "end_time": 926,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "a4ef30a0-f483-4f13-9aa3-bd64001122e0"
+    },
+    {
+      "start_time": 925,
+      "end_time": 926,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The best footage in the whole film is…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "1a530f3b-b10d-4abe-a498-999389e0e4b7"
+    },
+    {
+      "start_time": 926,
+      "end_time": 929,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        },
+        {
+          "tag": "Audience",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "7952c329-8c83-48b5-ab0f-87665e58eb5a"
+    },
+    {
+      "start_time": 929,
+      "end_time": 930,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Kenny get down here, get down!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "e050f349-1c91-47ad-ade6-0c60ac8d0958"
+    },
+    {
+      "start_time": 930,
+      "end_time": 931,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "c7fa88cd-1928-4b79-aa75-d17623b8657b"
+    },
+    {
+      "start_time": 931,
+      "end_time": 932,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Just a minute, I just got a couple more feet to shoot, you know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "8ea53b7b-ab16-4b68-a245-81428daca453"
+    },
+    {
+      "start_time": 932,
+      "end_time": 933,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "44654639-b821-4412-88c6-47b092badeb4"
+    },
+    {
+      "start_time": 933,
+      "end_time": 934,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Anyway."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "4ab51188-f20c-4815-bdbe-51ff453b8fde"
+    },
+    {
+      "start_time": 934,
+      "end_time": 935,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter continues, dies off."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "3e26497f-e226-4aa6-9f50-53f3b65a0231"
+    },
+    {
+      "start_time": 935,
+      "end_time": 961,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes reciting Mr Jackson’s eyewitness account."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "bc6e49a7-18ec-4790-898d-567a38a0fc67"
+    },
+    {
+      "start_time": 961,
+      "end_time": 968,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "At the time was about ten to fifteen minutes from that altitude–and I guess he was in the storm for forty minutes. Going up and down and down drafts inside of a theatre. [Laughs]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "61a14d4d-ad3a-4e60-b908-d40758e805cc"
+    },
+    {
+      "start_time": 968,
+      "end_time": 970,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "164f9c5e-b44a-41c6-9cca-a580c99d330c"
+    },
+    {
+      "start_time": 970,
+      "end_time": 986,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A cumulonimbus cloud outside, great story, uh… Apparently the lightning, the thunder was so loud, he could feel his teeth literally rattling, you know, and uh, at one point there was, he was in so much water he had trouble breathing, and he was wrapped in his own parachute, like swallowed [laughs]. Living terror."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "118d0c3d-f9af-4ff7-99e9-c9e94fcafb40"
+    },
+    {
+      "start_time": 986,
+      "end_time": 987,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "53095248-99d9-4a7b-b525-f76f88026938"
+    },
+    {
+      "start_time": 987,
+      "end_time": 989,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But he made it, you know, to tell the story."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "de4cb43d-6844-4560-8173-1d237416b9a7"
+    },
+    {
+      "start_time": 989,
+      "end_time": 990,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "High pitched squeak."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "551496af-8025-408a-8806-e8d0211d024f"
+    },
+    {
+      "start_time": 990,
+      "end_time": 992,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Paper ruffling, room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "84d426c3-3c3f-4d31-b7de-8f9ddb732876"
+    },
+    {
+      "start_time": 992,
+      "end_time": 998,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Okay, I’m gonna read um, one more: “Grid Erectile.” Which is a kind of incantation that introduces…"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "529b0ab4-97a9-4aab-9086-abba26a04643"
+    },
+    {
+      "start_time": 998,
+      "end_time": 999,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "High pitched squeak."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "bb74f140-2436-4a45-a8d2-e7925c7d0551"
+    },
+    {
+      "start_time": 999,
+      "end_time": 1029,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The natural history of Southwestern Ontario. Which actually, Southwestern Ontario extends to Montreal, strange. [Laughs]. Montreal is in here, it’s, I have it submerged though, I have the geography all changed around. “Grid Erectile.” Grid erectile’s a nice idea, you know, with recombinant, uh, engineering, recombinant genetics, it should be possible. I mean it’d be nice just like with skin grafts, like graft nipple tissue all over your body. Or, or erectile tissue, so you could have an entire–your whole body could be erectile tissue, you know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "ee4e2cfc-0989-4219-ac0b-75dd771aa1be"
+    },
+    {
+      "start_time": 1029,
+      "end_time": 1030,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "5ad35d0c-5f6d-4cf0-9276-e69b96a7f92e"
+    },
+    {
+      "start_time": 1030,
+      "end_time": 1031,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Interesting stuff, ya."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "3e81b409-cbd7-4195-a9fd-2dde8c5a8369"
+    },
+    {
+      "start_time": 1031,
+      "end_time": 1032,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "fb185ab6-8e65-4971-9619-d469cadfbea4"
+    },
+    {
+      "start_time": 1032,
+      "end_time": 1040,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Heh, wouldn’t be too fun looking, but you know. You’d be fun in bed [unintelligible]. “Grid Erectile.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "887950b9-03cc-48c5-9e4f-be3aae44ef7c"
+    },
+    {
+      "start_time": 1040,
+      "end_time": 1299,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Reads “Grid Erectile” [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "6d8e9aa4-7aa9-44ac-b8fd-3a85385a7d66"
+    },
+    {
+      "start_time": 1299,
+      "end_time": 1300,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "318a312a-ee14-4460-b547-43143bda7d92"
+    },
+    {
+      "start_time": 1300,
+      "end_time": 1346,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues “Grid Erectile.”"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "8bbd3897-ff60-4cd3-929e-5918d93781fd"
+    },
+    {
+      "start_time": 1346,
+      "end_time": 1347,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Christopher Dewdney"
+        }
+      ],
+      "uuid": "dbea8d6a-e4be-4fcd-936b-5d11d643a671"
+    },
+    {
+      "start_time": 1347,
+      "end_time": 1368,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "3038f912-df13-45b7-aa78-60608006ed3d"
+    },
+    {
+      "start_time": 1368,
+      "end_time": 1372,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "13068cff-522c-40fb-b26d-165511fe11d7"
+    },
+    {
+      "start_time": 1372,
+      "end_time": 1372,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "End of recording."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "END",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "55c329fb-16e5-4ff6-b0a8-a4595a6423e4"
+    }
+  ],
   "set": "Default",
   "event_id": "fcae1efb-1158-4e16-b8d0-adbbed00b8bc",
   "source_id": "6b78ce9f-6a03-4159-9cba-1ce82e72d3f1"
