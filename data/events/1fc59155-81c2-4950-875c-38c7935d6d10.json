@@ -7,7 +7,10 @@
       "file_url": "https://youtu.be/dTxVBbZUmNg?si=mB-x5k1hthu31kAg",
       "duration": 1014,
       "caption_set": [],
-      "set_sort": [],
+      "set_sort": [
+        "f4d34072-8d8d-432e-90c8-5ed4be364630",
+        "488ef624-fc78-41f5-93b2-1caebe1a3a5d"
+      ],
       "duration_overridden": true
     }
   },
@@ -41,6 +44,6 @@
   ],
   "created_at": "2026-12-15T18:38:50.378Z",
   "created_by": "spokenweb",
-  "updated_at": "2026-12-15T18:38:50.378Z",
+  "updated_at": "2026-12-15T21:41:22.445Z",
   "updated_by": "spokenweb"
 }
