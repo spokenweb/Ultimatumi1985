@@ -1,5 +1,27 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Eldon Garnet (born 1946) is a multidisciplinary artist and novelist based in Toronto, Ontario and a professor at the Ontario College of Art and Design. From 1975 to 1990 he was the editor of Impulse, a Canadian magazine of art and culture. He returned to Montreal for Ultimatum II in 1987, for which he read from his book “I Shot Mussolini”."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "5730c155-b1ac-4ca9-98a3-113f1ef5f3ad"
+    }
+  ],
   "event_id": "071193f2-6152-4334-871a-9666ef09640d",
   "set": "Alan Lord Commentary",
   "source_id": "8fdd0f90-1ed4-42fb-b574-cdf087fa24f0"
