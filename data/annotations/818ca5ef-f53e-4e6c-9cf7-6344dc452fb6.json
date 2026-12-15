@@ -1,5 +1,530 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "22a71f2a-aa99-47fa-a9f1-addbf4e6db1c"
+    },
+    {
+      "start_time": 2,
+      "end_time": 5,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Garnet. Le revue ‘Impulse’ de Toronto."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Alan Lord"
+        }
+      ],
+      "uuid": "d3a7dbf6-90c0-47a8-8750-3458cb8f30a3"
+    },
+    {
+      "start_time": 5,
+      "end_time": 14,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "ad81717d-ef10-417c-bdde-fa379b5b85a6"
+    },
+    {
+      "start_time": 14,
+      "end_time": 49,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This first, uh, piece is “To Speak Otherwise.” To speak otherwise, to introduce the object, to diminish the object, to raise the object, to lower the person, to raise the person, to use allegory, to speak otherwise, to use conveyance, to use expression, when expression becomes conveyance, and conveyance becomes expression. These are a series of lyrics, which were done in 1983, 1984. And I’m gonna finish now and you’re gonna watch them and hear them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        }
+      ],
+      "uuid": "c767b3e4-699a-47a7-afb7-5356b6cd2145"
+    },
+    {
+      "start_time": 49,
+      "end_time": 51,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligable speech, off-mic]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        }
+      ],
+      "uuid": "6864fe2d-d521-496b-be60-f4ab01ba4076"
+    },
+    {
+      "start_time": 51,
+      "end_time": 52,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic tap."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "700f766a-849c-4412-b35e-1f966d9b792a"
+    },
+    {
+      "start_time": 52,
+      "end_time": 74,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "8b173d8f-d5ec-4417-b8a1-b488063f369c"
+    },
+    {
+      "start_time": 74,
+      "end_time": 99,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "“To Speak Otherwise” plays [English and German]. Audiovisual piece featuring several distinct voices and sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        }
+      ],
+      "uuid": "5e4c9829-66f2-4d5f-8c08-59f7b147928c"
+    },
+    {
+      "start_time": 99,
+      "end_time": 100,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "ad915d51-1f60-4219-8019-3688413eeb1c"
+    },
+    {
+      "start_time": 100,
+      "end_time": 101,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "“To Speak Otherwise” resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        }
+      ],
+      "uuid": "33ca60d0-cecb-4e7b-bb66-f6fdfefb5daf"
+    },
+    {
+      "start_time": 101,
+      "end_time": 166,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence, slight static hum."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "50d6dcbc-537e-4465-a69f-873e65b14054"
+    },
+    {
+      "start_time": 166,
+      "end_time": 435,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "“To Speak Otherwise” resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        }
+      ],
+      "uuid": "5b79f4e6-33e1-4568-a651-dda1f0f82cb4"
+    },
+    {
+      "start_time": 435,
+      "end_time": 445,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And to continue in exactly the same vein. It’s a little bit of, uh, metaphoric particle theory."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        }
+      ],
+      "uuid": "b513d0e7-23bf-43a5-b524-6d49406817c3"
+    },
+    {
+      "start_time": 445,
+      "end_time": 489,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs spoken word piece [English]. Microphone feedback throughout."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "a8cbaac8-9cdd-4f6d-8685-486f2968aa3f"
+    },
+    {
+      "start_time": 489,
+      "end_time": 492,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "aaca17d9-3229-477b-bfd5-c0a704587265"
+    },
+    {
+      "start_time": 492,
+      "end_time": 500,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes spoken word performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        }
+      ],
+      "uuid": "b9b49f41-2b61-4e2a-ade9-5168cfb13564"
+    },
+    {
+      "start_time": 500,
+      "end_time": 506,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "ba9c97ca-cbc7-4df8-9a2e-bf365aa867f9"
+    },
+    {
+      "start_time": 506,
+      "end_time": 515,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the last thing I’d like to try and present is a movie. Uh, I apologize for the projection screen available but hopefully you can make it out."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        }
+      ],
+      "uuid": "40e461b2-d2d1-4e7b-b831-93cddeacd282"
+    },
+    {
+      "start_time": 515,
+      "end_time": 522,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "5c05a3b2-3d0c-4127-935b-483027acdf58"
+    },
+    {
+      "start_time": 522,
+      "end_time": 523,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "12ad0592-8a0b-4b1f-99ee-c24a0a4b1f72"
+    },
+    {
+      "start_time": 523,
+      "end_time": 524,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "d660c4db-b860-4bcb-8159-1e6821c87d19"
+    },
+    {
+      "start_time": 524,
+      "end_time": 1003,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Movie plays [English]. Male voice narrates the scene, children’s voices and environmental sounds accompany."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Eldon Garnet"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        }
+      ],
+      "uuid": "6beadd70-c5f8-487c-bcc6-64c2fba40f90"
+    },
+    {
+      "start_time": 1004,
+      "end_time": 1012,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Static."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "e460aad4-f079-48a2-93b4-64dd7f2dfbd4"
+    },
+    {
+      "start_time": 1012,
+      "end_time": 1012,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[End of recording]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "END",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "0e641b54-aad1-4cbb-a6a7-1b30aa6b0ad5"
+    }
+  ],
   "set": "Default",
   "event_id": "071193f2-6152-4334-871a-9666ef09640d",
   "source_id": "8fdd0f90-1ed4-42fb-b574-cdf087fa24f0"
