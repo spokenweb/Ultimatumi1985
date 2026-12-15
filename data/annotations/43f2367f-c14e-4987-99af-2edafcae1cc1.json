@@ -1202,27 +1202,6 @@
       "uuid": "83a11b29-9160-47b9-9500-5ebfdf2851aa"
     },
     {
-      "start_time": 74,
-      "end_time": 74,
-      "annotation": [
-        {
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "In addition to his own guitar playing, the musicians accompanying him are: Marika Tjelios: Bass , Erik Pyro: Drums , Claude Bourbonnais: Electric piano , Guy Bourbonnais : Guitar , and Michel Comeau: Synthesizer."
-            }
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "category": "Alan Lord Commentary",
-          "tag": "Event Description"
-        }
-      ],
-      "uuid": "2b56ece3-858c-4c25-a96c-fc5784db989c"
-    },
-    {
       "start_time": 137,
       "end_time": 137,
       "annotation": [
