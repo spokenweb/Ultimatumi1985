@@ -1,5 +1,48 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "janou saint-denis (May 6, 1930 – May 11, 2000) was a Montreal poet, essayist, actress and director. Janou founded the theater Les Satellites de Montréal in 1957 and produced works of Quebec playwrights including Claude Gauvreau and Félix Leclerc. In 1959 the theater opened for its first public readings of poetry. Starting in February 1975 she held the event Place aux Poètes, which she hosted for 26 years. She also organized and hosted four Nuits de la Poésie."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "dae42d6a-dd35-4a8e-87b9-d321fcad9f59"
+    },
+    {
+      "start_time": 193,
+      "end_time": 193,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In the fall of 1986, my book of French poetry “États Limites” was launched at Place Aux Poètes, at the invitation of janou saint-denis. I read the book in its entirety, accompanied by tapes, and instigated a raucous brouhaha with the help of Jean-Luc Bonspiel, Jack V, Anonyme Sanregret, Michel Lefebvre, Jean Dubé and his SCP boys. At a certain point janou had enough of the chaos and shut the lights off, yelling at us. As she tried to stop the show, Jean Dubé turned on a slide projector to allow me to finish reading the texts. After that we left, with Bonspiel and janou insulting each other pretty violently."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Personal Anecdote"
+        }
+      ],
+      "uuid": "719e146d-6048-45e6-a729-107b5fd2631a"
+    }
+  ],
   "event_id": "ba7106eb-75f6-48ac-bbfd-30620e35c4a7",
   "set": "Alan Lord Commentary",
   "source_id": "79f23562-1361-4b38-a422-39258650a9cb"
