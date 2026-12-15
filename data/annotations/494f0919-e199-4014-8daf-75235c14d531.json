@@ -50,7 +50,14 @@
           "type": "paragraph",
           "children": [
             {
-              "text": "The song “Et sortent les loups” is on the Ultimatum documentary vinyl LP."
+              "text": "The song “Et sortent les loups” is on the "
+            },
+            {
+              "text": "Ultimatum documentary vinyl LP",
+              "link": "https://www.discogs.com/release/2341164-Various-Ultimatum"
+            },
+            {
+              "text": "."
             }
           ]
         }
