@@ -1,5 +1,69 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Christopher Dewdney is a prize-winning poet and essayist based in Toronto. He wrote 11 books of poetry, 6 of non-fiction, and was either a finalist or winner of 8 awards."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "1fe3efe6-b7e9-477c-8698-850635688b73"
+    },
+    {
+      "start_time": 100,
+      "end_time": 100,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He also appeared in the classic documentary \"Poetry in Motion\". Poet and editor of Rampike Karl Jirgens praises his ability to \"articulate the link...between the empirical and the mystic.\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "1e6129ed-0a9c-4e8d-a7a5-c621cc99a5fa"
+    },
+    {
+      "start_time": 187,
+      "end_time": 187,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I strongly recommend a deeper investigation of Christopher Dewdney’s long and varied career on Wikipedia and elsewhere."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "External Resource"
+        }
+      ],
+      "uuid": "8410015e-17f2-4f90-b8c2-a7892c214d5f"
+    }
+  ],
   "event_id": "fcae1efb-1158-4e16-b8d0-adbbed00b8bc",
   "set": "Alan Lord Commentary",
   "source_id": "6b78ce9f-6a03-4159-9cba-1ce82e72d3f1"
