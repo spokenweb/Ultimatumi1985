@@ -1,5 +1,69 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A native of Quebec City, André Tcetera (André Trottier) is a professor of literature at Cégep de Sainte-Foy. In poetry, he published “Les saisons de l'arche” and also a collection of short stories titled “The Great Antonio et autres contes de cirque” (“The Great Antonio and Other Circus Tales”)."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "018e7712-6d3c-4246-a051-f1c64841af99"
+    },
+    {
+      "start_time": 74,
+      "end_time": 74,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In addition to his own guitar playing, the musicians accompanying him are: Marika Tjelios: Bass , Erik Pyro: Drums , Claude Bourbonnais: Electric piano , Guy Bourbonnais : Guitar , and Michel Comeau: Synthesizer."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Event Description"
+        }
+      ],
+      "uuid": "f7962f95-23bd-4d86-97bf-9e43f8bdb6aa"
+    },
+    {
+      "start_time": 137,
+      "end_time": 137,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The song “Et sortent les loups” is on the Ultimatum documentary vinyl LP."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "External Resource"
+        }
+      ],
+      "uuid": "88dd1f17-5d49-44df-8fbb-fdea33014a36"
+    }
+  ],
   "event_id": "1bda9785-47ea-4e26-8df5-5c3658fdc9a8",
   "set": "Alan Lord Commentary",
   "source_id": "e1ede574-d97a-4d1c-9308-5a9f7d798101"
