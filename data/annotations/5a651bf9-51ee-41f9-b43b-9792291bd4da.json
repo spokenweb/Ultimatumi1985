@@ -1,5 +1,1354 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "13883cbc-f54f-4d0d-b1c5-104ca6db1b7f"
+    },
+    {
+      "start_time": 3,
+      "end_time": 395,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Two voices chant and speak on top of electronic beats."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "1ba361e5-2035-4e31-a41b-aa6a00e2426a"
+    },
+    {
+      "start_time": 395,
+      "end_time": 398,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence. [Possible tape change]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "91b52995-821b-46d4-ba53-29c8c4aebfc8"
+    },
+    {
+      "start_time": 398,
+      "end_time": 488,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French and English]. Two voices chant and speak on top of electronic beats."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "6b7337e0-cca4-49c3-9f91-8748f773ba05"
+    },
+    {
+      "start_time": 488,
+      "end_time": 490,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Microphone feedback."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "c8daa94b-b613-4600-9a6f-1a74b90b1d60"
+    },
+    {
+      "start_time": 490,
+      "end_time": 680,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues piece with electronic music, saxophone."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "2e2fb720-4c29-439d-b09f-b6d9d0a9cf69"
+    },
+    {
+      "start_time": 680,
+      "end_time": 685,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        },
+        {
+          "tag": "Unknown",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "da75f451-f777-4b32-b1e7-2094eff5b98e"
+    },
+    {
+      "start_time": 685,
+      "end_time": 686,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Strums electric bass."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "a961bb15-d45d-4632-bf09-19c5e0463f5e"
+    },
+    {
+      "start_time": 686,
+      "end_time": 687,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audio surge."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "8c8aab19-4e22-4f88-aab2-0b5b9810472f"
+    },
+    {
+      "start_time": 687,
+      "end_time": 690,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Electric bass strumming continues. Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "078eb066-d9a4-4e99-949d-ad5eb31fb068"
+    },
+    {
+      "start_time": 690,
+      "end_time": 920,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Two voices chant, sing, and speak over rhythmic, electronic beats and electric bass."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "4cebfc86-7879-48f1-8288-ad8191586fb4"
+    },
+    {
+      "start_time": 920,
+      "end_time": 930,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "9746cc23-12d7-4bca-a756-5ca521e4753b"
+    },
+    {
+      "start_time": 930,
+      "end_time": 946,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Buzzing. String squeaks."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "5a1bcd1f-0591-4ea3-bc40-2ee0f6ed0871"
+    },
+    {
+      "start_time": 946,
+      "end_time": 1157,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Two voices chant, sing, and speak in unison, and apart, over rhythmic, electronic beats and electric bass."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "60222ae0-f10d-4b41-a457-28d258ac6d1c"
+    },
+    {
+      "start_time": 1157,
+      "end_time": 1159,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Buzzing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "05d414bd-b691-441d-99fd-ffee1a9203fd"
+    },
+    {
+      "start_time": 1159,
+      "end_time": 1159,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Wooping begins [cut off]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "b3c75e32-8075-4621-9728-24285d5f4870"
+    },
+    {
+      "start_time": 1159,
+      "end_time": 1163,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence. [Possible tape change]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "5e95394d-985c-4f7a-8f19-4bf57977f52b"
+    },
+    {
+      "start_time": 1163,
+      "end_time": 1344,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Two voices chant, sing, and speak in unison, and apart, over rhythmic, electronic beats and electric bass."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "1a24f40d-b904-4d42-b7f3-05562f633240"
+    },
+    {
+      "start_time": 1344,
+      "end_time": 1344,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "1565ec9d-92bf-4571-8bc1-beefd97e3a8b"
+    },
+    {
+      "start_time": 1344,
+      "end_time": 1352,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "f62c694a-4903-4cbe-9ce9-998cf5e16f5a"
+    },
+    {
+      "start_time": 1352,
+      "end_time": 1354,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Plays electric bass."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "f93339f7-ed7d-4ec1-8a41-59ad99da9b19"
+    },
+    {
+      "start_time": 1352,
+      "end_time": 1355,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "4d13d607-98e3-4d48-a0df-dbbbe65664d0"
+    },
+    {
+      "start_time": 1355,
+      "end_time": 1644,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Male voice begins, speaking over bass. Electronic beats. Two voices chant, sing, and speak in unison, and apart, over the music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "34b81488-b965-4e59-8f6a-690d008e55f6"
+    },
+    {
+      "start_time": 1644,
+      "end_time": 1645,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "752ccd22-4a14-4c85-9734-b08eed0da1bc"
+    },
+    {
+      "start_time": 1645,
+      "end_time": 1646,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass strum."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "12042540-0c93-4336-8e78-24d7f9498037"
+    },
+    {
+      "start_time": 1646,
+      "end_time": 1648,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "3327f337-a733-41b7-ad98-cbdc61abff08"
+    },
+    {
+      "start_time": 1648,
+      "end_time": 1652,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass strumming resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "c0724461-e66d-4f8d-b70f-6f19079d7a47"
+    },
+    {
+      "start_time": 1652,
+      "end_time": 1654,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues. Whistling."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "bb441f1e-8b2d-4cc1-800e-50b16f3b733d"
+    },
+    {
+      "start_time": 1654,
+      "end_time": 1657,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass strumming resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "eb7f2ae6-aa4f-4105-906b-9fde2268dbc9"
+    },
+    {
+      "start_time": 1657,
+      "end_time": 1662,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues. Whistling continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "51d2c582-b74d-4f0d-8ea5-b13c43af9525"
+    },
+    {
+      "start_time": 1662,
+      "end_time": 1665,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass strumming resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "dd2cc860-b805-40d8-b94b-4f0f1f767583"
+    },
+    {
+      "start_time": 1665,
+      "end_time": 1667,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Buzzing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "2343dd58-ab24-4579-87c6-5ab62f39ea33"
+    },
+    {
+      "start_time": 1367,
+      "end_time": 1847,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Electric bass strumming, accompanied by electronic beats. Male voice begins. Horns. Two voices chant, sing, and speak in unison, and apart, over the music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "62c0933c-9b46-4bc5-9faf-73340193d798"
+    },
+    {
+      "start_time": 1847,
+      "end_time": 1858,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "05286d66-2381-45dd-9c85-c11467ad0126"
+    },
+    {
+      "start_time": 1858,
+      "end_time": 1860,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise. Buzz, hum."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "57d03979-735b-4a10-b4d0-f2e99eff6afe"
+    },
+    {
+      "start_time": 1860,
+      "end_time": 1865,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass strumming and tuning."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "3153e5b1-3464-4867-9a54-f609e831d533"
+    },
+    {
+      "start_time": 1865,
+      "end_time": 1871,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Music and reverb. Bass strumming continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "4965f06b-98d9-40b7-9f50-d11fb206aada"
+    },
+    {
+      "start_time": 1871,
+      "end_time": 1874,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise. Buzz, hum."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "245e307f-6bab-4606-ab9a-712aee9acb6e"
+    },
+    {
+      "start_time": 1874,
+      "end_time": 1876,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass strumming resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "39033fae-364f-46c3-9719-ad245a8cdadf"
+    },
+    {
+      "start_time": 1876,
+      "end_time": 1877,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise. Buzz, hum."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "be3087c7-a341-41ca-9465-8e9d1b63a0dd"
+    },
+    {
+      "start_time": 1877,
+      "end_time": 1878,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Air release sound."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "abac11d5-ec80-49da-b892-a27f50464d28"
+    },
+    {
+      "start_time": 1878,
+      "end_time": 1880,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Distant music fades in."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "cc970fe8-ff03-4618-a3e5-ad3453068c11"
+    },
+    {
+      "start_time": 1880,
+      "end_time": 1885,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass tuning resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "e17aa13b-810d-4f66-91d7-4e95f4d7a1ef"
+    },
+    {
+      "start_time": 113100,
+      "end_time": 1895,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Electronic music fades in with tuning bass sounds overtop."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "4613351a-d4df-498a-b2f8-117ce5387319"
+    },
+    {
+      "start_time": 1895,
+      "end_time": 2044,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Electronic music. Electric bass strumming. Drum machine. Two voices chant, sing, and speak in unison, and apart, over the music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "1fe516e1-c375-4c87-ac5c-ae83fe8935e5"
+    },
+    {
+      "start_time": 2044,
+      "end_time": 2057,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause and whooping while Setting and Tech: Music fades out."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "df343207-2921-40b7-aec5-48b406ddd8df"
+    },
+    {
+      "start_time": 2057,
+      "end_time": 2061,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise. Buzz, hum."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "2e14e9c2-a937-4528-aeee-6b2721fe6563"
+    },
+    {
+      "start_time": 2061,
+      "end_time": 2062,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Loud sound."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "f2783f54-3a11-4f39-9bfa-487aa75bf5dd"
+    },
+    {
+      "start_time": 2062,
+      "end_time": 2065,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence. [Possible tape change]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "6d459208-2f69-4a09-be56-cb18d5ad8769"
+    },
+    {
+      "start_time": 2065,
+      "end_time": 2242,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Electronic music. Drum machine. Horns. Two voices chant, sing, and speak in unison, and apart, over the music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "a42c9aac-c405-432f-a0e6-6f03fd1cd5f4"
+    },
+    {
+      "start_time": 2242,
+      "end_time": 2255,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "16d0b1ff-a567-4318-8524-4bf9132342d7"
+    },
+    {
+      "start_time": 2255,
+      "end_time": 2270,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise. Buzz, hum."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "6d8fb3ba-9bfc-4a26-94f6-6bb3e545a8f0"
+    },
+    {
+      "start_time": 2065,
+      "end_time": 2608,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Lazers. Electronic music. Drum machine. Electric bass. Two voices chant, sing, and speak in unison, and apart, over the music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "1954f2aa-25d9-4190-a589-cc6a2c75de60"
+    },
+    {
+      "start_time": 2608,
+      "end_time": 2612,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "6e0889ee-9f15-4ab8-a229-d1cd0ebd72d1"
+    },
+    {
+      "start_time": 2612,
+      "end_time": 2613,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Merci."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Concept Variable"
+        }
+      ],
+      "uuid": "cfe64ee7-80f9-49b2-ae58-97c152e1067d"
+    },
+    {
+      "start_time": 2612,
+      "end_time": 2620,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "665bcc08-9930-49ea-924a-5890883acb96"
+    },
+    {
+      "start_time": 2620,
+      "end_time": 2639,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence. [Possible tape change]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "c8ce1990-0363-4947-a2ed-14002fb5d9eb"
+    },
+    {
+      "start_time": 2639,
+      "end_time": 2654,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Women’s voice singing over reggae beat."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Unknown",
+          "category": "Setting and Tech"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "7109941b-02e0-4be4-9443-288e8eabbc08"
+    },
+    {
+      "start_time": 2654,
+      "end_time": 2657,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "952bcca1-f6a0-414b-8af0-116c1b160fb5"
+    },
+    {
+      "start_time": 2657,
+      "end_time": 2657,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[End of recording]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "END",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "a0e4beac-88a8-4d9b-b30e-691b2bd261b9"
+    }
+  ],
   "set": "Default",
   "event_id": "bd7d6e44-818c-42eb-9363-4abaa36ece0a",
   "source_id": "00bf0e92-4e2b-4bd2-add4-f50c10638653"
