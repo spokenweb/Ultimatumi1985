@@ -1202,27 +1202,6 @@
       "uuid": "83a11b29-9160-47b9-9500-5ebfdf2851aa"
     },
     {
-      "start_time": 0,
-      "end_time": 0,
-      "annotation": [
-        {
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "A native of Quebec City, André Tcetera (André Trottier) is a professor of literature at Cégep de Sainte-Foy. In poetry, he published “Les saisons de l'arche” and also a collection of short stories titled “The Great Antonio et autres contes de cirque” (“The Great Antonio and Other Circus Tales”)."
-            }
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "category": "Alan Lord Commentary",
-          "tag": "Biographical Context"
-        }
-      ],
-      "uuid": "a1a203a2-1643-4a90-8418-f829ea3951ef"
-    },
-    {
       "start_time": 74,
       "end_time": 74,
       "annotation": [
