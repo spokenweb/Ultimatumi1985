@@ -1,5 +1,1207 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 140,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [French]. Recites written piece. Microphone feedback throughout."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "4f2d23e0-71f0-4cbf-9461-21cc03f8d3f8"
+    },
+    {
+      "start_time": 140,
+      "end_time": 140,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "6437019a-72ca-4c15-bc80-4a912da5d7c1"
+    },
+    {
+      "start_time": 140,
+      "end_time": 141,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "cdfdd135-00fb-4287-808a-24677dda4d24"
+    },
+    {
+      "start_time": 141,
+      "end_time": 142,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Croak sound."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "44c75a70-efb7-478d-a07e-4df354d97ee8"
+    },
+    {
+      "start_time": 142,
+      "end_time": 206,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "3d67440f-6167-4f0f-9050-8e59acb1853b"
+    },
+    {
+      "start_time": 206,
+      "end_time": 208,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sera pas long la, [unintelligible]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "5eea6f97-90c5-4610-8986-b5f42731f159"
+    },
+    {
+      "start_time": 208,
+      "end_time": 248,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "4f869a3b-de36-4a1e-8dad-096779088446"
+    },
+    {
+      "start_time": 248,
+      "end_time": 249,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Et euh, bon. Bon."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "db45d599-9f50-495e-b8a1-391107bd25e3"
+    },
+    {
+      "start_time": 249,
+      "end_time": 275,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "98ba7ab0-b863-4e6e-a749-39172f0e19ec"
+    },
+    {
+      "start_time": 275,
+      "end_time": 276,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "On [unintelligible] pas du ZZ Top."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "0d99a508-00e1-45cb-8d93-b79ed79d462e"
+    },
+    {
+      "start_time": 276,
+      "end_time": 277,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligble]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "f203f3c3-508f-47cb-8f91-0aca84b2cbbe"
+    },
+    {
+      "start_time": 277,
+      "end_time": 280,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Les… [Unintelligible], ca ne sera pas long. Une page."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "ac415f05-c5fc-4831-bbb1-2de47246ac22"
+    },
+    {
+      "start_time": 280,
+      "end_time": 370,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "1003d913-48b1-427e-88aa-2252b43c7326"
+    },
+    {
+      "start_time": 370,
+      "end_time": 371,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Distant yell."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "af703d5f-6498-4780-accd-88c26edfb1f2"
+    },
+    {
+      "start_time": 371,
+      "end_time": 377,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "48f0cae0-c224-421c-9123-99344d659c83"
+    },
+    {
+      "start_time": 377,
+      "end_time": 378,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Vas y Erik."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "8d9adbce-6910-4dc3-95f7-38f511cecc3e"
+    },
+    {
+      "start_time": 378,
+      "end_time": 380,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Un, deux, trois, quatre."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        }
+      ],
+      "uuid": "f46604dd-29cc-405f-ac6e-ace7c15f8264"
+    },
+    {
+      "start_time": 380,
+      "end_time": 639,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs “Et Sortent Les Loups” [French]. Rhythmic instrumental music [bass, drums, synthesizer, piano, and electric guitar] with spoken word."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Michel Comeau"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Claude Bourbonnais"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "ae439af2-b3ca-4324-ab04-78f1bf5e5dbf"
+    },
+    {
+      "start_time": 639,
+      "end_time": 642,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "“Et Sortent Les Loups” fades out."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "4c6b1080-6647-4073-8bfa-1b2182580ae2"
+    },
+    {
+      "start_time": 642,
+      "end_time": 643,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "1f27fb5a-091d-4292-952f-c39901a39ce8"
+    },
+    {
+      "start_time": 643,
+      "end_time": 646,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "9bfe6bc6-eb2d-4d8b-afc1-916c02975190"
+    },
+    {
+      "start_time": 646,
+      "end_time": 647,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Merci."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "a5b2cd9b-406b-40ce-b2cb-ce66ba2e69fa"
+    },
+    {
+      "start_time": 647,
+      "end_time": 652,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues. Instrument sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "e6fe5fba-7384-49e7-92f6-4e2144cd947b"
+    },
+    {
+      "start_time": 652,
+      "end_time": 656,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Electric guitar riff begins."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "8550eebd-44cf-490e-b44c-1e60a50a27f6"
+    },
+    {
+      "start_time": 656,
+      "end_time": 662,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Guitar riff continues]. Je vous euh, je vais presenter le–les musiciens avec moi. Euh. [Snare hit]. Le guitar monsieur Guy Bourbonnais."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "202c5c9a-2cda-478b-94ce-81ce178421ec"
+    },
+    {
+      "start_time": 662,
+      "end_time": 665,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "22de65ce-789d-424b-b556-326febf197f6"
+    },
+    {
+      "start_time": 665,
+      "end_time": 666,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Apres ca, a–"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "5fd72764-464c-4d8b-867a-1d81d3d74709"
+    },
+    {
+      "start_time": 666,
+      "end_time": 676,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Drums join in]. A batterie, monsieur Erik Pirro. A la basse–"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "bc6e76e4-3625-48fc-8954-ee368f4b0e8d"
+    },
+    {
+      "start_time": 676,
+      "end_time": 686,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Bass joins in]. Mademoiselle Marika Tjelios. [Musical interlude]. Aux synthetiseurs, monsieur Michel Comeau."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "09e3e9a1-1f87-48cb-90d3-a74d9b79905a"
+    },
+    {
+      "start_time": 686,
+      "end_time": 692,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Synetheizer joins in]. [Music continues]. Au piano, Claude Bourbonnais."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Michel Comeau"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "fbccd3fa-5650-431f-a960-d262f1f795b3"
+    },
+    {
+      "start_time": 692,
+      "end_time": 834,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Piano joins in. Performs musical piece [French]. Rhythmic instrumental music [bass, drums, synthesizer, piano, and electric guitar] with spoken word. Sound dips throughout."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Claude Bourbonnais"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Michel Comeau"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "82de27a8-cae2-4c3c-981a-be584d0bd8c1"
+    },
+    {
+      "start_time": 834,
+      "end_time": 931,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audio takes on a distorted quality. Musical performance continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Claude Bourbonnais"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Michel Comeau"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "71e820f4-e992-4e8b-aacc-271f07d37892"
+    },
+    {
+      "start_time": 931,
+      "end_time": 934,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audio cuts out. Possible tape change."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "9be21f47-1a52-4ae9-b182-a558e2d39e73"
+    },
+    {
+      "start_time": 934,
+      "end_time": 1062,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs musical piece [French]. Rhythmic instrumental music [bass, drums, synthesizer, piano, and electric guitar] with spoken word."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Claude Bourbonnais"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Michel Comeau"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Music"
+        }
+      ],
+      "uuid": "7b668c75-bff6-49a1-918f-29f67c14e0a5"
+    },
+    {
+      "start_time": 1062,
+      "end_time": 1156,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audio dips. Performance continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Claude Bourbonnais"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Michel Comeau"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Erik Pirro"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "Guy Bourbonnais"
+        }
+      ],
+      "uuid": "10f51f7a-c1ab-4ef0-b1b1-d0f1c383caa1"
+    },
+    {
+      "start_time": 1156,
+      "end_time": 1158,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "0bd7d59f-962d-48a4-9061-ef12d19bf1e9"
+    },
+    {
+      "start_time": 1158,
+      "end_time": 1159,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bass hit."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Marika Tjelios"
+        }
+      ],
+      "uuid": "66c0dce1-2089-4852-93b2-5c214f2a1274"
+    },
+    {
+      "start_time": 1159,
+      "end_time": 1160,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "4078ba52-b834-41dc-95de-26b67a4e034d"
+    },
+    {
+      "start_time": 1160,
+      "end_time": 1161,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Merci"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "757a4737-1cb9-4495-828d-4c23094bd3ab"
+    },
+    {
+      "start_time": 1161,
+      "end_time": 1162,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "8e6540fb-b0b2-46e3-89b7-03437a19e6f8"
+    },
+    {
+      "start_time": 1162,
+      "end_time": 1163,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Le Red Shift, pis euh.."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "a0a040ef-0459-465f-826d-ecc8039b83e0"
+    },
+    {
+      "start_time": 1163,
+      "end_time": 1165,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "abe92a61-6feb-419f-9216-2c0570492815"
+    },
+    {
+      "start_time": 1165,
+      "end_time": 1167,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Possibly: Cocktail pour Cocktou] s’en viennent. Bonne soiree."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Andre Tcetera"
+        }
+      ],
+      "uuid": "da152883-cdf4-4d8a-a71d-083eba0d5050"
+    },
+    {
+      "start_time": 1167,
+      "end_time": 1177,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "41473be8-3a0c-41ec-b148-dc924f68d7f6"
+    },
+    {
+      "start_time": 1177,
+      "end_time": 1178,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bravo !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "22f8af29-3487-431f-93c2-1c766cdce06c"
+    },
+    {
+      "start_time": 1178,
+      "end_time": 1179,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligible]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "7f64da40-14ab-411b-8c51-a20749dad72b"
+    },
+    {
+      "start_time": 1179,
+      "end_time": 1193,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues. Shouting and whistling."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "1dd60edb-5e3f-4465-9818-34e9c3b8e882"
+    },
+    {
+      "start_time": 1193,
+      "end_time": 1208,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "9a81eae5-5e69-4cab-a1e4-340b21853580"
+    },
+    {
+      "start_time": 1208,
+      "end_time": 1208,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[End of recording]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "END",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "83a11b29-9160-47b9-9500-5ebfdf2851aa"
+    }
+  ],
   "set": "Default",
   "event_id": "1bda9785-47ea-4e26-8df5-5c3658fdc9a8",
   "source_id": "e1ede574-d97a-4d1c-9308-5a9f7d798101"
