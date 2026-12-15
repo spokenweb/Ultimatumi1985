@@ -1,5 +1,959 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 1,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "53d26f2a-3bb4-4187-b15f-07db1be71e5c"
+    },
+    {
+      "start_time": 1,
+      "end_time": 200,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs piece [English]. Spoken word, singing, and chanting over live song and percussion."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "32b72fae-269a-4318-a054-c9634cc68b92"
+    },
+    {
+      "start_time": 200,
+      "end_time": 203,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Whooping. Scattered applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "728037d8-3115-42df-b82f-e0330f63c596"
+    },
+    {
+      "start_time": 203,
+      "end_time": 203,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tap, audio surge."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "5c7f4f0b-bf19-46b1-b2e5-02376164fcd8"
+    },
+    {
+      "start_time": 203,
+      "end_time": 206,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "091dbe84-221e-4458-ac9e-6794300ff817"
+    },
+    {
+      "start_time": 206,
+      "end_time": 212,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performing piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "fc093803-2ff8-4960-b8f8-34cf924b59ee"
+    },
+    {
+      "start_time": 212,
+      "end_time": 212,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tap, audio surge."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "6e561e78-e35b-4fbe-9507-84321c2e18d7"
+    },
+    {
+      "start_time": 212,
+      "end_time": 444,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performing piece."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "839e9de1-ad1f-4c56-829c-70e912c3e6cc"
+    },
+    {
+      "start_time": 444,
+      "end_time": 450,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "5ef8496e-f2b4-42c1-ad4c-7a70b53f58fd"
+    },
+    {
+      "start_time": 450,
+      "end_time": 601,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues vocalizing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "4fed63fc-6a17-406e-a9b9-d9b3ab366f1e"
+    },
+    {
+      "start_time": 601,
+      "end_time": 612,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "4421ce44-2178-4829-932c-a1ccb71770c4"
+    },
+    {
+      "start_time": 612,
+      "end_time": 619,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise, chatter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "d437d468-8199-4809-aeba-aa241316f84f"
+    },
+    {
+      "start_time": 619,
+      "end_time": 622,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "2eda2d69-82c1-43d0-b6ca-a1b19e6b640d"
+    },
+    {
+      "start_time": 622,
+      "end_time": 636,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs poem [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "571dcc09-40f8-485c-83b3-77e9b294c43b"
+    },
+    {
+      "start_time": 696,
+      "end_time": 697,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "6f0488f5-ebcd-4d9d-bad9-7c3ce4c3b859"
+    },
+    {
+      "start_time": 697,
+      "end_time": 718,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "6c291d97-2935-42be-bdde-e16703cdaa95"
+    },
+    {
+      "start_time": 718,
+      "end_time": 719,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "fe6d475f-80c3-4275-a3b7-a0f7b8535aea"
+    },
+    {
+      "start_time": 719,
+      "end_time": 731,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "1175a9ac-8638-4353-a577-db89915a5c8a"
+    },
+    {
+      "start_time": 731,
+      "end_time": 732,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "c206d365-1ce1-411e-b954-bb01822aa86f"
+    },
+    {
+      "start_time": 732,
+      "end_time": 744,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "f8282902-35b5-4ae9-9a48-d987f9c117e0"
+    },
+    {
+      "start_time": 744,
+      "end_time": 747,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise, chatter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "7a3d5fb7-0cab-48ff-b8ae-845f808854e7"
+    },
+    {
+      "start_time": 747,
+      "end_time": 750,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "776a7922-ad7a-475b-8701-a51c6b9f3a48"
+    },
+    {
+      "start_time": 750,
+      "end_time": 813,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs poem [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "16416cd5-0d75-40b5-8397-0c843b85eead"
+    },
+    {
+      "start_time": 813,
+      "end_time": 814,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "f2d52302-d6c6-43fe-9456-59bbc4f25e6f"
+    },
+    {
+      "start_time": 814,
+      "end_time": 821,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause, mic sounds continue."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "6d513a9e-6d4c-428e-bac5-7df05bdd4d2b"
+    },
+    {
+      "start_time": 821,
+      "end_time": 836,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "862173a6-917c-4dec-a3e1-a166487e0f72"
+    },
+    {
+      "start_time": 836,
+      "end_time": 839,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "92b135b7-e26a-40dd-88e5-facc1357a428"
+    },
+    {
+      "start_time": 839,
+      "end_time": 878,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs poem [English]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "bf8919bd-09e1-4580-95ec-021fe3524b0d"
+    },
+    {
+      "start_time": 878,
+      "end_time": 881,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "3624706b-e2e0-4fce-bad5-073c709cd78e"
+    },
+    {
+      "start_time": 881,
+      "end_time": 884,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "ecb4967e-073e-4b99-9c80-e45e41bbd862"
+    },
+    {
+      "start_time": 884,
+      "end_time": 886,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "6e9272da-6870-446d-940f-576dee6bbbf0"
+    },
+    {
+      "start_time": 886,
+      "end_time": 895,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "f1a79a4f-b846-4626-9286-74d197cb7e68"
+    },
+    {
+      "start_time": 895,
+      "end_time": 896,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Laughter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "94358dac-89e4-4020-84cf-b33e0901bca9"
+    },
+    {
+      "start_time": 896,
+      "end_time": 898,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "f9f02877-0369-4814-9c4d-e9b553e4fc60"
+    },
+    {
+      "start_time": 898,
+      "end_time": 899,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mic sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "f9b59bfd-8ebd-45e3-b211-4dafe517ee86"
+    },
+    {
+      "start_time": 899,
+      "end_time": 904,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "c83ab0ad-5bad-4162-8ec7-9fcb3250e612"
+    },
+    {
+      "start_time": 904,
+      "end_time": 906,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "53995835-e64e-4338-bc04-101c177bf29d"
+    },
+    {
+      "start_time": 906,
+      "end_time": 914,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Okay that’s it from me. Does everyone want to stand up? Nous chantons ensemble. [Rhythmic percussion starts]. Traditional honey song, we just sing honey honey over and over again. Okay?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "9a2f3f61-3d5e-4a32-b60c-424202100a48"
+    },
+    {
+      "start_time": 914,
+      "end_time": 918,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "33cee65d-a2c6-41e5-b18b-1a609b50208b"
+    },
+    {
+      "start_time": 918,
+      "end_time": 927,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Chants honey song. Volume low [far from mic]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "ead89b1c-7cdf-49aa-ae8e-7f214dadcdac"
+    },
+    {
+      "start_time": 927,
+      "end_time": 966,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues chanting honey song. Volume jumps up. Audience chants along [low]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "a6e90457-6891-4b77-b990-84431f96a27a"
+    },
+    {
+      "start_time": 966,
+      "end_time": 967,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you very much."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "bill bissett"
+        }
+      ],
+      "uuid": "d8f4abe7-4c17-4af4-94df-c2827667bac6"
+    },
+    {
+      "start_time": 967,
+      "end_time": 977,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "9695c21c-bde7-485f-a1c0-03026092cc59"
+    },
+    {
+      "start_time": 977,
+      "end_time": 981,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "40d56a54-692e-4ceb-9879-587f8f6731d4"
+    },
+    {
+      "start_time": 981,
+      "end_time": 981,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[End of recording]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "END",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "495aa091-1cbd-4e81-87fb-797f2720b218"
+    }
+  ],
   "set": "Default",
   "event_id": "1fc59155-81c2-4950-875c-38c7935d6d10",
   "source_id": "f7764759-7701-4fb1-921f-f67cce452c18"
