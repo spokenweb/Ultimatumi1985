@@ -956,31 +956,6 @@
       "uuid": "e17aa13b-810d-4f66-91d7-4e95f4d7a1ef"
     },
     {
-      "start_time": 113100,
-      "end_time": 1895,
-      "annotation": [
-        {
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "Electronic music fades in with tuning bass sounds overtop."
-            }
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "category": "Setting and Tech",
-          "tag": "Music"
-        },
-        {
-          "category": "Performers and Speakers",
-          "tag": "Concept Variable"
-        }
-      ],
-      "uuid": "4613351a-d4df-498a-b2f8-117ce5387319"
-    },
-    {
       "start_time": 1895,
       "end_time": 2044,
       "annotation": [
