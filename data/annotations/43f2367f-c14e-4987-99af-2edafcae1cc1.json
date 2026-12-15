@@ -1200,27 +1200,6 @@
         }
       ],
       "uuid": "83a11b29-9160-47b9-9500-5ebfdf2851aa"
-    },
-    {
-      "start_time": 137,
-      "end_time": 137,
-      "annotation": [
-        {
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "The song “Et sortent les loups” is on the Ultimatum documentary vinyl LP."
-            }
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "category": "Alan Lord Commentary",
-          "tag": "External Resource"
-        }
-      ],
-      "uuid": "e65637c3-7213-4484-b3b5-d7fb8de7b9e3"
     }
   ],
   "set": "Audio Desciption",
