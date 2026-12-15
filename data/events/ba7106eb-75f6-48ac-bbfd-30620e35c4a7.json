@@ -1,0 +1,34 @@
+{
+  "audiovisual_files": {
+    "79f23562-1361-4b38-a422-39258650a9cb": {
+      "label": "janou saint denis at Ultimatum I, 1985",
+      "is_offline": false,
+      "file_type": "Audio",
+      "file_url": "https://youtu.be/I0Dmfef7zSw?si=cZ4_InARIQXiGMwk",
+      "duration": 2116,
+      "caption_set": [],
+      "set_sort": [],
+      "duration_overridden": true
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The following is a transcription of janou saint-denis’ performance at the Ultimatum Festival, Saturday May 4th, 1985 at the Foufounes Électriques bar and performance space in Montréal, Québec, Canada. saint-denis, here lower-cased, was a Québécoise poet, essayist, actress and director from Montréal. She founded the théâtre Les Satellites de Montréal in 1957 and Éditions du Soudain to hold poetry shows, notably the event Place aux Poète, which ran for twenty-six years."
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "janou saint-denis at Ultimatum Festival 1985-05-04",
+  "av_file_order": [
+    "79f23562-1361-4b38-a422-39258650a9cb"
+  ],
+  "created_at": "2026-12-15T19:00:00.655Z",
+  "created_by": "spokenweb",
+  "updated_at": "2026-12-15T19:00:00.655Z",
+  "updated_by": "spokenweb"
+}
