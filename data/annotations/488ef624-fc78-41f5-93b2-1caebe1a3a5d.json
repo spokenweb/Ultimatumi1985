@@ -1,5 +1,69 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 0,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bill Bissett is a legendary Vancouver-based sound poet, known for his quirky and unconventional performances."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Biographical Context"
+        }
+      ],
+      "uuid": "be226190-0e55-42bf-9283-59545c756cce"
+    },
+    {
+      "start_time": 61,
+      "end_time": 61,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For this performance, Bill warbled indigenous chants while shaking maracas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "Event Description"
+        }
+      ],
+      "uuid": "3164f5cd-e689-4ee2-84e3-4074f61ba921"
+    },
+    {
+      "start_time": 123,
+      "end_time": 123,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I strongly recommend a deeper investigation of  Bill Bissett on Wikipedia and elsewhere, as his complex life and career are worth exploring in detail."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Alan Lord Commentary",
+          "tag": "External Resource"
+        }
+      ],
+      "uuid": "d0ca9e2d-1e18-4a75-9113-ad952e7a97da"
+    }
+  ],
   "event_id": "1fc59155-81c2-4950-875c-38c7935d6d10",
   "set": "Alan Lord Commentary",
   "source_id": "f7764759-7701-4fb1-921f-f67cce452c18"
