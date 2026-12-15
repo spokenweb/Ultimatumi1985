@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "6b78ce9f-6a03-4159-9cba-1ce82e72d3f1": {
+      "label": "Christopher Dewdney at Ultimatum I, 1985",
+      "is_offline": false,
+      "file_type": "Audio",
+      "file_url": "https://youtu.be/G2_USZxeWWE?si=prxI9PwIjTneuRPh",
+      "duration": 0,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The following is a transcription of the Christopher Dewdney set at Ultimatum, Thursday May 2nd, 1985 at the Foufounes Électriques. Dewdney is a poet and essayist from London, Ontario, Canada. He moved to Toronto, Ontario in 1980 and taught at the McLuhan Institute. He has been a finalist for the Governor General's Award for Poetry four times, and has won the CBC Literary Prize for Poetry. His major works include Predators of the Adoration, (1983), Soul of The World: Unlocking the Secrets of Time (2008), Acquainted with the Night (2004), and Alter Sublime (1980). In this performance, he reads “Control Data” and “Exploding Hearts” from After Sublime (1980), “Poem Using Lines Spoken by Suzanne” later published in Children of the Outer Dark (2009), and “Grid Erectile,” part of The Cenozoic Asylum or A Natural History of Southwestern Ontario, Book 2 (1983). He also relays an eye-witness account of a tornado. In 2018, Dewdney went on to publish a non-fiction work on tornados called 18 Miles. In his work High Friends in Low Places, Alan Lord names Dewdney as one of “Canada's top established adventurous poets” (p.130)."
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "Christopher Dewdney at Ultimatum Festival 1985-05-02",
+  "av_file_order": [
+    "6b78ce9f-6a03-4159-9cba-1ce82e72d3f1"
+  ],
+  "created_at": "2026-12-15T18:43:14.084Z",
+  "created_by": "spokenweb",
+  "updated_at": "2026-12-15T18:43:14.084Z",
+  "updated_by": "spokenweb"
+}
