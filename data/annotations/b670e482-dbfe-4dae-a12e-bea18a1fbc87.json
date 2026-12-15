@@ -1,5 +1,2161 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 1,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "saint-denis euhn ?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "6ee5f41b-b27c-46af-8968-9e346409746a"
+    },
+    {
+      "start_time": 1,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligable]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "c069092f-bb0b-4861-90ea-6a9ad0f6b750"
+    },
+    {
+      "start_time": 2,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Un. On est tout contre. [Off mic] Tout contre !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "5dfbbe53-af0f-47af-a043-0b9792cf6590"
+    },
+    {
+      "start_time": 4,
+      "end_time": 6,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues speaking [unintelligable]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "e44bbadb-d576-4f1d-bb67-49b7324ea86c"
+    },
+    {
+      "start_time": 6,
+      "end_time": 10,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bon maintenant tu m’ecoutes ? Hahahaha, defis !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "f7a15a4e-0951-437d-b797-b0a4aa6dac10"
+    },
+    {
+      "start_time": 10,
+      "end_time": 13,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues speaking [unintelligable]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "41ed4313-18c7-499e-9746-cf873ad80ac2"
+    },
+    {
+      "start_time": 13,
+      "end_time": 16,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "6674b071-af62-4d60-a782-d7474237b11d"
+    },
+    {
+      "start_time": 16,
+      "end_time": 173,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs poem [French]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "81a6cabb-8a7d-4aa6-a8db-24da95608def"
+    },
+    {
+      "start_time": 173,
+      "end_time": 173,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "ccce7175-f81e-46bf-b68b-97fcec8b6fea"
+    },
+    {
+      "start_time": 174,
+      "end_time": 177,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Les gens ne sont pas sure. [Repeats line from poem:] C’est un pays qu'il nous faut ?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "3fb0e2f8-af17-4942-afec-4a097d795df7"
+    },
+    {
+      "start_time": 177,
+      "end_time": 178,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "06222037-1f03-459b-8d32-d8dad97e419d"
+    },
+    {
+      "start_time": 178,
+      "end_time": 179,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligable]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "789cf027-0292-43d7-b419-6c3c47a92ce7"
+    },
+    {
+      "start_time": 179,
+      "end_time": 183,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Repeats line from poem:] C’est un pays qui nous faut ! Mon dieu que vous etes morts."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "dde92996-efb2-4170-bef0-fc7523e3ab07"
+    },
+    {
+      "start_time": 183,
+      "end_time": 184,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligable]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "e084c663-26c2-4b54-bdd9-5c3d92bdaaf5"
+    },
+    {
+      "start_time": 184,
+      "end_time": 427,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes poetry performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "ad826a93-63ab-4953-b94b-dc22f2eb2d6d"
+    },
+    {
+      "start_time": 427,
+      "end_time": 431,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sound of papers flipping. Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "0c421c7f-50ca-4d5e-b757-140025b3990a"
+    },
+    {
+      "start_time": 431,
+      "end_time": 432,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligable]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "39a6173f-c20c-4502-b4ec-703b1dc89348"
+    },
+    {
+      "start_time": 432,
+      "end_time": 438,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Non, c’est parce que je suis tres tres tres deranger par euh… J’ai ecoute les autres mais je parlais pas pendant ce temps la. Bon."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "a62344be-2627-4f46-99fb-5181804b91a1"
+    },
+    {
+      "start_time": 438,
+      "end_time": 567,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes poetry performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "bf3f9730-e4c9-41de-a516-d9a4a9ac7915"
+    },
+    {
+      "start_time": 567,
+      "end_time": 568,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "ace555ba-a947-46f3-8a33-f2bec79d92e5"
+    },
+    {
+      "start_time": 568,
+      "end_time": 579,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "1a0d6426-8211-4d72-a003-dd54ff556c2f"
+    },
+    {
+      "start_time": 579,
+      "end_time": 579,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "c624bcb9-25f0-44e0-b431-75d4f9e55d99"
+    },
+    {
+      "start_time": 579,
+      "end_time": 589,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "946109ee-4245-4695-9e12-0dddbc32ebd3"
+    },
+    {
+      "start_time": 589,
+      "end_time": 589,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audio blip."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "1c233ce1-21c4-415e-bb20-33afa2b21283"
+    },
+    {
+      "start_time": 589,
+      "end_time": 595,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "9f9e118b-3e1e-4418-91e3-a5ae81c1f9c0"
+    },
+    {
+      "start_time": 595,
+      "end_time": 596,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "27f12d54-3717-41f3-b151-3a5bf3827c0a"
+    },
+    {
+      "start_time": 596,
+      "end_time": 598,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligable]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "77b5e29e-a91d-475a-9683-74a822240978"
+    },
+    {
+      "start_time": 598,
+      "end_time": 613,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "fa457d65-d929-44c9-afdd-5811e78d5686"
+    },
+    {
+      "start_time": 613,
+      "end_time": 615,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligable, off mic]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "342950f4-4c2e-4532-8d3d-1836fb3aba68"
+    },
+    {
+      "start_time": 615,
+      "end_time": 623,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "0fa41086-dcbd-4d0c-8b7b-78ed1062b0e1"
+    },
+    {
+      "start_time": 623,
+      "end_time": 624,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audio plays."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "c7a75a18-cc00-41b1-b47d-6d536c64729b"
+    },
+    {
+      "start_time": 624,
+      "end_time": 627,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "cbe61829-2d83-40bd-9e9e-cda4755104c6"
+    },
+    {
+      "start_time": 627,
+      "end_time": 628,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Coughs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "ec8d225d-362a-46fd-b70a-7812569e3e0b"
+    },
+    {
+      "start_time": 628,
+      "end_time": 637,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "2037f7e1-3729-42e1-81a0-771dd819939a"
+    },
+    {
+      "start_time": 637,
+      "end_time": 647,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recording of a voice starts [French]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        }
+      ],
+      "uuid": "5494f133-f72f-4515-a2db-236677f77911"
+    },
+    {
+      "start_time": 647,
+      "end_time": 656,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recording muffles, static texture."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "32284137-5a8a-4372-8822-ebaa72684c88"
+    },
+    {
+      "start_time": 656,
+      "end_time": 794,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recorded guitar music. Spanish singer. Audio corrupted, static throughout."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        },
+        {
+          "tag": "Tech",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "57bb5a9a-4d0b-467c-a239-0c536104eedd"
+    },
+    {
+      "start_time": 794,
+      "end_time": 797,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "21fef821-80e0-4b6e-aefc-142c710141d8"
+    },
+    {
+      "start_time": 797,
+      "end_time": 819,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs [French] over a recording of a voice [Spanish]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        }
+      ],
+      "uuid": "3ba81d69-e86f-4d71-8f00-b2782323d69d"
+    },
+    {
+      "start_time": 819,
+      "end_time": 821,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bravo !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "5239c98a-c510-4825-9339-52c24c7f37ce"
+    },
+    {
+      "start_time": 821,
+      "end_time": 925,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause. Recorded guitar music plays."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        },
+        {
+          "tag": "Recorded Sound",
+          "category": "Setting and Tech"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "d4c98863-08c8-4623-89c3-bf51103ce7be"
+    },
+    {
+      "start_time": 825,
+      "end_time": 834,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recorded guitar music continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "9aeeef0e-c3ef-47c0-8486-919cdf0e664c"
+    },
+    {
+      "start_time": 834,
+      "end_time": 979,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs [French] over a recording of guitar music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "dbd7fe23-e9c6-4177-803f-1cc3d11ff566"
+    },
+    {
+      "start_time": 979,
+      "end_time": 979,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tape machine click."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "c726f9bc-88bc-41f3-bbbc-d2057b09dcbf"
+    },
+    {
+      "start_time": 979,
+      "end_time": 984,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "a661a3c2-b438-4333-8bc2-e306f654ddc3"
+    },
+    {
+      "start_time": 984,
+      "end_time": 988,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tapping sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "1f542dbc-bb70-4cec-81db-7f16bcf5d467"
+    },
+    {
+      "start_time": 988,
+      "end_time": 991,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Je voudrais que tu prennes des petits taps de l’horloge, s’il vous plait."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "610e1474-e4dc-4c03-8090-a42388d0a4c4"
+    },
+    {
+      "start_time": 991,
+      "end_time": 994,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "aee6ce2e-649e-4d8c-8400-dce1ad9c7747"
+    },
+    {
+      "start_time": 994,
+      "end_time": 1000,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tapping sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "a7cc93f7-ea81-4443-8a8c-82372e88a852"
+    },
+    {
+      "start_time": 1000,
+      "end_time": 1008,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ticking sound. Low. Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "f8531f58-fc35-4311-9a85-b7e11010e46e"
+    },
+    {
+      "start_time": 1008,
+      "end_time": 1111,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs [French] over a recording of ticking."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        }
+      ],
+      "uuid": "2201f174-43f6-401e-b918-74321c51c7e3"
+    },
+    {
+      "start_time": 1111,
+      "end_time": 1121,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "54b72c33-0926-45ec-a952-c2fed739e476"
+    },
+    {
+      "start_time": 1121,
+      "end_time": 1123,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "e7185d9a-82f7-4c07-88b0-e7fb90994b33"
+    },
+    {
+      "start_time": 1123,
+      "end_time": 1165,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recorded ensemble music with a female vocalist plays. Grainy quality."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "f7a93f3f-b838-4a81-aead-9acca4076852"
+    },
+    {
+      "start_time": 1165,
+      "end_time": 1167,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Clapping."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "b6a0085d-45e7-4393-b93a-c7a680099a69"
+    },
+    {
+      "start_time": 1167,
+      "end_time": 1292,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recorded music continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "53117312-2f2d-46e4-bb6d-1d62ab16ba3d"
+    },
+    {
+      "start_time": 1292,
+      "end_time": 1293,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tape machine click."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "06d69554-7e09-456a-a47c-713f820b613a"
+    },
+    {
+      "start_time": 1293,
+      "end_time": 1299,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Chatter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "d0aeaf30-015e-4fba-a750-5f68c707f087"
+    },
+    {
+      "start_time": 1299,
+      "end_time": 1556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs poetry [French]. Audience noise and chatter throughout."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "c8834f2c-cb50-4045-afc9-28ee6787bb9f"
+    },
+    {
+      "start_time": 1556,
+      "end_time": 1597,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audio muffles, dips, crackles. Continues Performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "d6bcc9dc-1c33-47c9-a53b-c1a00a033efb"
+    },
+    {
+      "start_time": 1597,
+      "end_time": 1601,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "aee7c8db-f03a-441f-a50d-d84f4f1b0b54"
+    },
+    {
+      "start_time": 1601,
+      "end_time": 1604,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Audience member joins chant with saint-denis."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "c1bbcf07-e246-46ea-8ce8-f726463d707e"
+    },
+    {
+      "start_time": 1604,
+      "end_time": 1681,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "7ee7bd1e-4433-438c-9512-0c3805c5e527"
+    },
+    {
+      "start_time": 1681,
+      "end_time": 1684,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "dc1c12b8-a3f5-437c-b952-975043a4485d"
+    },
+    {
+      "start_time": 1684,
+      "end_time": 1690,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Resumes performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        },
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "504ccc85-b71e-4824-91d0-db3f1eea89ad"
+    },
+    {
+      "start_time": 1690,
+      "end_time": 1697,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause, bravos."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "87044a2b-8c2d-4f9b-b239-807ecb2ebcfd"
+    },
+    {
+      "start_time": 1697,
+      "end_time": 1702,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tape sounds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Unknown"
+        }
+      ],
+      "uuid": "118dbfab-def9-4fff-ab50-ad94e1100693"
+    },
+    {
+      "start_time": 1702,
+      "end_time": 1703,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "1e7cef61-ce3e-4583-8338-76cf564db734"
+    },
+    {
+      "start_time": 1703,
+      "end_time": 1796,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Recording of singing [French] over music."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recorded Sound"
+        },
+        {
+          "tag": "Music",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "96d4605c-920f-424a-8653-e771112fd1d9"
+    },
+    {
+      "start_time": 1796,
+      "end_time": 1798,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "08c2e4b6-aac9-449b-a84e-47de9e90c759"
+    },
+    {
+      "start_time": 1798,
+      "end_time": 1892,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs poetry [French]. Audience chatter throughout."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        },
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "d5302f18-074d-4fbd-b806-3bcd4860f607"
+    },
+    {
+      "start_time": 1892,
+      "end_time": 1893,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Microphone feedback."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Tech"
+        }
+      ],
+      "uuid": "2b04cce9-971f-49d1-8f53-f665bd107768"
+    },
+    {
+      "start_time": 1893,
+      "end_time": 1958,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "ec750551-3e42-479f-a117-54b17c6d4b7e"
+    },
+    {
+      "start_time": 1958,
+      "end_time": 1961,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Carre saint-louis !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "6da91c0b-8ac6-4b30-8b21-f6aa217e2993"
+    },
+    {
+      "start_time": 1961,
+      "end_time": 1965,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance [Call and response]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "7e649775-6d3a-4b5a-9d02-1fdb83cb74e9"
+    },
+    {
+      "start_time": 1965,
+      "end_time": 1968,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Prie pour nous !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "b9e6925e-9c81-4f87-9328-022efc8b89ed"
+    },
+    {
+      "start_time": 1968,
+      "end_time": 1971,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance [Call and response]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "b058b488-e297-46a6-8728-c619f462b0b0"
+    },
+    {
+      "start_time": 1971,
+      "end_time": 1973,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Rue Saint-Denis !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "7c3b1742-1c2f-4d4a-8d14-5edb4cfec724"
+    },
+    {
+      "start_time": 1973,
+      "end_time": 1976,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance [Call and response]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "64fb2db5-a5ad-460d-b45e-004cd6e5c1ad"
+    },
+    {
+      "start_time": 1976,
+      "end_time": 1979,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Prie pour nous !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "3d57a4cf-dd41-4f86-a45c-a22bcb9f1650"
+    },
+    {
+      "start_time": 1979,
+      "end_time": 1983,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Et la je r’ajoute, rue Saint-Laurent !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "3f5709f5-3f73-41f3-91c6-19a374088d5b"
+    },
+    {
+      "start_time": 1983,
+      "end_time": 1983,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Rue Saint-Laurent !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "16037deb-6194-4821-b798-4f712698e4b3"
+    },
+    {
+      "start_time": 1983,
+      "end_time": 1988,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance [Call and response]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "f60aa103-3c4b-4d6c-b483-0d35b23232ea"
+    },
+    {
+      "start_time": 1988,
+      "end_time": 1992,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Prie pour nous !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "f48f5348-6f1f-48be-a282-8cc5fa2fd2a2"
+    },
+    {
+      "start_time": 1992,
+      "end_time": 2016,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continues performance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "362bc186-f762-4960-8d8e-d1469e0a90d3"
+    },
+    {
+      "start_time": 2016,
+      "end_time": 2017,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[Unintelligible]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "2e993077-8fca-4edd-83d9-3c8f1e18bb9b"
+    },
+    {
+      "start_time": 2017,
+      "end_time": 2027,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "b406d4d4-f39e-40d6-83a0-a6ebf5e0004a"
+    },
+    {
+      "start_time": 2027,
+      "end_time": 2030,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Avant de partir je v’ais aller vous dire un tout p’ti. Il dit tout simplement :"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "640020f5-2bf7-42b4-b0b2-2c9cf54eea39"
+    },
+    {
+      "start_time": 2030,
+      "end_time": 2082,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Performs poem [French]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "janou saint-denis"
+        }
+      ],
+      "uuid": "96005376-f85b-4170-a0ce-82de8b20ab30"
+    },
+    {
+      "start_time": 2082,
+      "end_time": 2083,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh, bravo !"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Performers and Speakers",
+          "tag": "Audience Member"
+        }
+      ],
+      "uuid": "35632d5e-c364-4e06-a0d8-3bc0224720ab"
+    },
+    {
+      "start_time": 2083,
+      "end_time": 2085,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "260de354-2e00-43bc-a934-9a94776ffc1e"
+    },
+    {
+      "start_time": 2085,
+      "end_time": 2089,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "79dfa975-3bac-41a0-811e-a99cbd875481"
+    },
+    {
+      "start_time": 2089,
+      "end_time": 2090,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "c2fda9a2-1182-4e1f-9dc8-d79c7e36fd66"
+    },
+    {
+      "start_time": 2090,
+      "end_time": 2092,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "bf8bf586-4952-42f9-ad80-62bdb2c421f9"
+    },
+    {
+      "start_time": 2092,
+      "end_time": 2093,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "e25ddebd-697f-426c-b2e6-dd9cd377f15b"
+    },
+    {
+      "start_time": 2093,
+      "end_time": 2102,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cuts out. Silence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Recording"
+        }
+      ],
+      "uuid": "7d7ae452-1383-464b-91b8-3c030722ffc0"
+    },
+    {
+      "start_time": 2102,
+      "end_time": 2106,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Applause resumes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Audience"
+        }
+      ],
+      "uuid": "8da7de35-3ea4-4e54-8cb2-1a5257efd2bb"
+    },
+    {
+      "start_time": 2106,
+      "end_time": 2116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Room noise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Setting and Tech",
+          "tag": "Foufounes Electriques"
+        }
+      ],
+      "uuid": "d61f96e0-5988-4b1c-85dc-c248b04a9d8c"
+    },
+    {
+      "start_time": 2116,
+      "end_time": 2116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "[End of recording]."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "END",
+          "category": "Setting and Tech"
+        }
+      ],
+      "uuid": "865291e5-1fbe-4481-8cc4-d405e7726036"
+    }
+  ],
   "set": "Default",
   "event_id": "ba7106eb-75f6-48ac-bbfd-30620e35c4a7",
   "source_id": "79f23562-1361-4b38-a422-39258650a9cb"
